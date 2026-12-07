@@ -9,11 +9,5 @@ class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
 
-    /**
-     * Seed the application's database.
-     */
-    public function run(): void
-    {
-        // The live catalogue intentionally begins empty. Reference scenarios live on /examples.
-    }
+    public function run(): void {}
 }
