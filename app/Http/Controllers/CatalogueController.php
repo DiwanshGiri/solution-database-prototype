@@ -22,7 +22,6 @@ class CatalogueController extends Controller
         return view('catalogue.index', compact('problems','solutions','tags','kpis','cases','selectedProblem','selectedSolution','availableSolutions','offers','allOffers','recommendedKpis'));
     }
 
-    public function examples() { return view('catalogue.examples'); }
     public function storeProblem(Request $request) { Problem::create($request->validate(['name'=>'required|max:255','description'=>'nullable'])); return back()->with('success','Problem added to the catalogue.'); }
     public function updateProblem(Request $request, Problem $problem) { $problem->update($request->validate(['name'=>'required|max:255','description'=>'nullable'])); return back()->with('success','Problem updated.'); }
     public function destroyProblem(Problem $problem) { $problem->delete(); return back()->with('success','Problem removed. Related solutions and offers remain available.'); }

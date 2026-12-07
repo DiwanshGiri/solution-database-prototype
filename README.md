@@ -20,7 +20,7 @@ php artisan serve
 
 Open `http://127.0.0.1:8000`.
 
-The catalogue is designed to start without required sample data. The **Testing examples** page provides two reference scenarios without inserting them into the database. To completely clear local example data during development, use `php artisan migrate:fresh` (this deletes local records).
+The catalogue is designed to start without required sample data. To completely clear local example data during development, use `php artisan migrate:fresh` (this deletes local records).
 
 ## Database design
 

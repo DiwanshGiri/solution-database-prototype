@@ -17,4 +17,3 @@ Route::post('/kpis', [CatalogueController::class, 'storeKpi'])->name('kpis.store
 Route::delete('/kpis/{kpi}', [CatalogueController::class, 'destroyKpi'])->name('kpis.destroy');
 Route::post('/cases', [CatalogueController::class, 'storeCase'])->name('cases.store');
 Route::delete('/cases/{case}', [CatalogueController::class, 'destroyCase'])->name('cases.destroy');
-Route::get('/examples', [CatalogueController::class, 'examples'])->name('examples');
